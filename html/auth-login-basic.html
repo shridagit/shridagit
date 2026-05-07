@@ -1,0 +1,260 @@
+<!doctype html>
+
+<html
+  lang="en"
+  class="layout-wide customizer-hide"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+
+  <title>Login | Volunteer LMS</title>
+
+  <meta name="description" content="Volunteer LMS Login Page" />
+
+  <!-- Favicon -->
+
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
+
+  <!-- Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+
+  <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+
+  <!-- Core CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+
+  <link rel="stylesheet" href="../assets/css/demo.css" />
+
+  <!-- Vendors CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+
+  <!-- Page CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/pages/page-auth.css" />
+
+  <!-- Helpers -->
+
+  <script src="../assets/vendor/js/helpers.js"></script>
+
+  <!-- Config -->
+
+  <script src="../assets/js/config.js"></script>
+
+</head>
+
+<body>
+
+<!-- Content -->
+
+<div class="container-xxl">
+
+  <div class="authentication-wrapper authentication-basic container-p-y">
+
+    <div class="authentication-inner">
+
+      <!-- Login Card -->
+
+      <div class="card px-sm-6 px-0">
+
+        <div class="card-body">
+
+          <!-- LMS Heading -->
+
+          <div class="text-center mb-5">
+
+            <h2 class="text-primary fw-bold">
+
+              Volunteer LMS
+
+            </h2>
+
+            <p class="mb-0">
+
+              Secure Login Portal
+
+            </p>
+
+          </div>
+
+          <!-- Login Form -->
+
+          <form
+            id="formAuthentication"
+            class="mb-4">
+
+            <!-- Email -->
+
+            <div class="mb-3">
+
+              <label class="form-label">
+
+                Email Address
+
+              </label>
+
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter your email"
+                required />
+
+            </div>
+
+            <!-- Password -->
+
+            <div class="mb-4">
+
+              <label class="form-label">
+
+                Password
+
+              </label>
+
+              <input
+                type="password"
+                class="form-control"
+                placeholder="Enter password"
+                required />
+
+            </div>
+
+            <!-- Login Button -->
+
+            <button
+              type="button"
+              class="btn btn-primary d-grid w-100"
+              onclick="loginUser()">
+
+              Login
+
+            </button>
+
+          </form>
+
+         
+
+          <!-- Security Note -->
+
+          <div class="text-center mt-4">
+
+            <small class="text-muted">
+
+              Student and Teacher accounts are managed securely by LMS administrators.
+
+            </small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- /Login Card -->
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- / Content -->
+
+<!-- Core JS -->
+
+<script src="../assets/vendor/libs/jquery/jquery.js"></script>
+
+<script src="../assets/vendor/libs/popper/popper.js"></script>
+
+<script src="../assets/vendor/js/bootstrap.js"></script>
+
+<script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+
+<script src="../assets/vendor/js/menu.js"></script>
+
+<!-- Main JS -->
+
+<script src="../assets/js/main.js"></script>
+
+<!-- Login Script -->
+
+<script>
+
+function loginUser() {
+
+  const email =
+    document.querySelector('input[type="email"]').value;
+
+  const password =
+    document.querySelector('input[type="password"]').value;
+
+  // ADMIN LOGIN
+
+  if(
+    email === "admin@lms.com" &&
+    password === "admin123"
+  ) {
+
+    window.location.href =
+      "admin-dashboard.html";
+
+  }
+
+  // TEACHER LOGIN
+
+  else if(
+    email === "teacher@lms.com" &&
+    password === "teacher123"
+  ) {
+
+    window.location.href =
+      "teacher-dashboard.html";
+
+  }
+
+  // STUDENT LOGIN
+
+  else if(
+    email === "student@lms.com" &&
+    password === "student123"
+  ) {
+
+    window.location.href =
+      "student-dashboard.html";
+
+  }
+
+  // INVALID LOGIN
+
+  else {
+
+    alert(
+      "Invalid credentials"
+    );
+
+  }
+
+}
+
+</script>
+
+</body>
+
+</html>

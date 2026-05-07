@@ -1,0 +1,647 @@
+<!doctype html>
+
+<html
+  lang="en"
+  class="layout-menu-fixed layout-compact"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+
+  <title>Students Management | Volunteer LMS</title>
+
+  <meta name="description" content="Volunteer LMS Students Management" />
+
+  <!-- Favicon -->
+
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
+
+  <!-- Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+
+  <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+
+  <!-- Core CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+
+  <link rel="stylesheet" href="../assets/css/demo.css" />
+
+  <!-- Vendors CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+
+  <!-- Helpers -->
+
+  <script src="../assets/vendor/js/helpers.js"></script>
+
+  <!-- Config -->
+
+  <script src="../assets/js/config.js"></script>
+
+</head>
+
+<body>
+
+<div class="layout-wrapper layout-content-navbar">
+
+  <div class="layout-container">
+
+    <!-- Sidebar -->
+
+    <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+
+      <div class="app-brand demo">
+
+        <a href="admin-dashboard.html" class="app-brand-link">
+
+          <span class="app-brand-text demo menu-text fw-bold ms-2">
+
+            Volunteer LMS
+
+          </span>
+
+        </a>
+
+      </div>
+
+      <div class="menu-divider mt-0"></div>
+
+      <div class="menu-inner-shadow"></div>
+
+      <!-- Sidebar Menu -->
+
+      <ul class="menu-inner py-1">
+
+        <li class="menu-item">
+
+          <a href="admin-dashboard.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-home"></i>
+
+            <div>Dashboard</div>
+
+          </a>
+
+        </li>
+
+        <li class="menu-item active">
+
+          <a href="students.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-user"></i>
+
+            <div>Students</div>
+
+          </a>
+
+        </li>
+
+        <li class="menu-item">
+
+          <a href="teachers.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-group"></i>
+
+            <div>Teachers</div>
+
+          </a>
+
+        </li>
+
+        <li class="menu-item">
+
+          <a href="courses.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-book"></i>
+
+            <div>Courses</div>
+
+          </a>
+
+        </li>
+
+        <li class="menu-item">
+
+          <a href="attendance.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-calendar-check"></i>
+
+            <div>Attendance</div>
+
+          </a>
+
+        </li>
+
+        <li class="menu-item">
+
+          <a href="finance.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-wallet"></i>
+
+            <div>Fees & Finance</div>
+
+          </a>
+
+        </li>
+
+        <li class="menu-item">
+
+          <a href="reports.html" class="menu-link">
+
+            <i class="menu-icon tf-icons bx bx-bar-chart"></i>
+
+            <div>Reports</div>
+
+          </a>
+
+        </li>
+
+      </ul>
+
+    </aside>
+
+    <!-- /Sidebar -->
+
+    <!-- Layout Page -->
+
+    <div class="layout-page">
+
+      <!-- Navbar -->
+
+      <nav
+        class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme">
+
+        <div class="navbar-nav-right d-flex align-items-center justify-content-between w-100">
+
+          <h4 class="mb-0">
+
+            Student Management
+
+          </h4>
+
+          <button
+            class="btn btn-primary"
+            onclick="window.location.href='student-register.html'">
+
+            + Add Student
+
+          </button>
+
+        </div>
+
+      </nav>
+
+      <!-- /Navbar -->
+
+      <!-- Content Wrapper -->
+
+      <div class="content-wrapper">
+
+        <!-- Content -->
+
+        <div class="container-xxl flex-grow-1 container-p-y">
+
+          <!-- Statistics -->
+
+          <div class="row mb-4">
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+              <div class="card">
+
+                <div class="card-body">
+
+                  <p>Total Students</p>
+
+                  <h3>1,250</h3>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+              <div class="card">
+
+                <div class="card-body">
+
+                  <p>Active Students</p>
+
+                  <h3>1,120</h3>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+              <div class="card">
+
+                <div class="card-body">
+
+                  <p>Pending Fees</p>
+
+                  <h3>85</h3>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+              <div class="card">
+
+                <div class="card-body">
+
+                  <p>Attendance Avg.</p>
+
+                  <h3>92%</h3>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Search and Filters -->
+
+          <div class="card mb-4">
+
+            <div class="card-body">
+
+              <div class="row">
+
+                <div class="col-md-4 mb-3">
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Search Student" />
+
+                </div>
+
+                <div class="col-md-3 mb-3">
+
+                  <select class="form-control">
+
+                    <option>All Courses</option>
+
+                    <option>Python Programming</option>
+
+                    <option>Web Development</option>
+
+                    <option>Data Science</option>
+
+                    <option>Java Programming</option>
+
+                  </select>
+
+                </div>
+
+                <div class="col-md-3 mb-3">
+
+                  <select class="form-control">
+
+                    <option>All Status</option>
+
+                    <option>Active</option>
+
+                    <option>Inactive</option>
+
+                  </select>
+
+                </div>
+
+                <div class="col-md-2 mb-3">
+
+                  <button class="btn btn-primary w-100">
+
+                    Search
+
+                  </button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Students Table -->
+
+          <div class="card">
+
+            <div class="card-body">
+
+              <h4 class="mb-4">
+
+                Registered Students
+
+              </h4>
+
+              <div class="table-responsive">
+
+                <table class="table table-bordered table-hover">
+
+                  <thead>
+
+                    <tr>
+
+                      <th>ID</th>
+
+                      <th>Student Name</th>
+
+                      <th>Course</th>
+
+                      <th>Attendance</th>
+
+                      <th>Fees</th>
+
+                      <th>Status</th>
+
+                      <th>Actions</th>
+
+                    </tr>
+
+                  </thead>
+
+                  <tbody>
+
+                    <tr>
+
+                      <td>STU1025</td>
+
+                      <td>Rahul Sharma</td>
+
+                      <td>Python Programming</td>
+
+                      <td>93%</td>
+
+                      <td>
+
+                        <span class="badge bg-success">
+
+                          Paid
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <span class="badge bg-success">
+
+                          Active
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <button class="btn btn-sm btn-primary">
+
+                          View
+
+                        </button>
+
+                        <button class="btn btn-sm btn-warning">
+
+                          Edit
+
+                        </button>
+
+                      </td>
+
+                    </tr>
+
+                    <tr>
+
+                      <td>STU1026</td>
+
+                      <td>Priya Patil</td>
+
+                      <td>Data Science</td>
+
+                      <td>88%</td>
+
+                      <td>
+
+                        <span class="badge bg-danger">
+
+                          Pending
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <span class="badge bg-success">
+
+                          Active
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <button class="btn btn-sm btn-primary">
+
+                          View
+
+                        </button>
+
+                        <button class="btn btn-sm btn-warning">
+
+                          Edit
+
+                        </button>
+
+                      </td>
+
+                    </tr>
+
+                    <tr>
+
+                      <td>STU1027</td>
+
+                      <td>Amit Joshi</td>
+
+                      <td>Web Development</td>
+
+                      <td>79%</td>
+
+                      <td>
+
+                        <span class="badge bg-success">
+
+                          Paid
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <span class="badge bg-warning">
+
+                          Inactive
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <button class="btn btn-sm btn-primary">
+
+                          View
+
+                        </button>
+
+                        <button class="btn btn-sm btn-warning">
+
+                          Edit
+
+                        </button>
+
+                      </td>
+
+                    </tr>
+
+                    <tr>
+
+                      <td>STU1028</td>
+
+                      <td>Neha Kulkarni</td>
+
+                      <td>Java Programming</td>
+
+                      <td>95%</td>
+
+                      <td>
+
+                        <span class="badge bg-success">
+
+                          Paid
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <span class="badge bg-success">
+
+                          Active
+
+                        </span>
+
+                      </td>
+
+                      <td>
+
+                        <button class="btn btn-sm btn-primary">
+
+                          View
+
+                        </button>
+
+                        <button class="btn btn-sm btn-warning">
+
+                          Edit
+
+                        </button>
+
+                      </td>
+
+                    </tr>
+
+                  </tbody>
+
+                </table>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- /Content -->
+
+        <!-- Footer -->
+
+        <footer class="content-footer footer bg-footer-theme">
+
+          <div class="container-xxl">
+
+            <div class="py-3 text-center">
+
+              © 2026 Volunteer LMS
+
+            </div>
+
+          </div>
+
+        </footer>
+
+      </div>
+
+      <!-- /Content Wrapper -->
+
+    </div>
+
+    <!-- /Layout Page -->
+
+  </div>
+
+</div>
+
+<!-- Core JS -->
+
+<script src="../assets/vendor/libs/jquery/jquery.js"></script>
+
+<script src="../assets/vendor/libs/popper/popper.js"></script>
+
+<script src="../assets/vendor/js/bootstrap.js"></script>
+
+<script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+
+<script src="../assets/vendor/js/menu.js"></script>
+
+<!-- Main JS -->
+
+<script src="../assets/js/main.js"></script>
+
+</body>
+
+</html>

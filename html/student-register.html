@@ -1,0 +1,426 @@
+<!doctype html>
+
+<html
+  lang="en"
+  class="layout-wide customizer-hide"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+
+  <title>Student Registration | Volunteer LMS</title>
+
+  <meta name="description" content="Volunteer LMS Student Registration" />
+
+  <!-- Favicon -->
+
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
+
+  <!-- Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+
+  <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+
+  <!-- Core CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+
+  <link rel="stylesheet" href="../assets/css/demo.css" />
+
+  <!-- Vendors CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+
+  <!-- Page CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/pages/page-auth.css" />
+
+  <!-- Helpers -->
+
+  <script src="../assets/vendor/js/helpers.js"></script>
+
+  <!-- Config -->
+
+  <script src="../assets/js/config.js"></script>
+
+</head>
+
+<body>
+
+<!-- Content -->
+
+<div class="container-xxl">
+
+  <div class="authentication-wrapper authentication-basic container-p-y">
+
+    <div class="authentication-inner" style="max-width:900px;">
+
+      <!-- Registration Card -->
+
+      <div class="card px-sm-6 px-0">
+
+        <div class="card-body">
+
+          <!-- Heading -->
+
+          <div class="text-center mb-5">
+
+            <h2 class="text-primary fw-bold">
+
+              Student Registration
+
+            </h2>
+
+            <p class="mb-0">
+
+              Add new student to Volunteer LMS
+
+            </p>
+
+          </div>
+
+          <!-- Registration Form -->
+
+          <form id="studentRegisterForm">
+
+            <div class="row">
+
+              <!-- Student Name -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Full Name
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter student name"
+                  required />
+
+              </div>
+
+              <!-- Email -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Email Address
+
+                </label>
+
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter email address"
+                  required />
+
+              </div>
+
+              <!-- Mobile -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Mobile Number
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter mobile number"
+                  required />
+
+              </div>
+
+              <!-- Student ID -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Student ID
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="STU1025"
+                  required />
+
+              </div>
+
+              <!-- Course -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Select Course
+
+                </label>
+
+                <select class="form-control">
+
+                  <option>Python Programming</option>
+
+                  <option>Data Science</option>
+
+                  <option>Web Development</option>
+
+                  <option>Java Programming</option>
+
+                </select>
+
+              </div>
+
+              <!-- Batch -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Batch
+
+                </label>
+
+                <select class="form-control">
+
+                  <option>Morning Batch</option>
+
+                  <option>Evening Batch</option>
+
+                  <option>Weekend Batch</option>
+
+                </select>
+
+              </div>
+
+              <!-- Admission Date -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Admission Date
+
+                </label>
+
+                <input
+                  type="date"
+                  class="form-control" />
+
+              </div>
+
+              <!-- Fees -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Course Fees
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="₹50,000" />
+
+              </div>
+
+              <!-- Address -->
+
+              <div class="col-12 mb-3">
+
+                <label class="form-label">
+
+                  Address
+
+                </label>
+
+                <textarea
+                  class="form-control"
+                  rows="3"
+                  placeholder="Enter student address"></textarea>
+
+              </div>
+
+              <!-- Parent Name -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Parent/Guardian Name
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter parent name" />
+
+              </div>
+
+              <!-- Parent Mobile -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Parent Mobile Number
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter parent mobile number" />
+
+              </div>
+
+              <!-- Username -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Username
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="student@lms.com" />
+
+              </div>
+
+              <!-- Password -->
+
+              <div class="col-md-6 mb-4">
+
+                <label class="form-label">
+
+                  Password
+
+                </label>
+
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Create password" />
+
+              </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="d-flex gap-3">
+
+              <button
+                type="button"
+                class="btn btn-primary"
+                onclick="registerStudent()">
+
+                Register Student
+
+              </button>
+
+              <button
+                type="reset"
+                class="btn btn-outline-secondary">
+
+                Reset Form
+
+              </button>
+
+            </div>
+
+          </form>
+
+          <!-- Success Message -->
+
+          <div
+            id="registrationMessage"
+            class="mt-4">
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- /Registration Card -->
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- / Content -->
+
+<!-- Core JS -->
+
+<script src="../assets/vendor/libs/jquery/jquery.js"></script>
+
+<script src="../assets/vendor/libs/popper/popper.js"></script>
+
+<script src="../assets/vendor/js/bootstrap.js"></script>
+
+<script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+
+<script src="../assets/vendor/js/menu.js"></script>
+
+<!-- Main JS -->
+
+<script src="../assets/js/main.js"></script>
+
+<!-- Registration Script -->
+
+<script>
+
+function registerStudent() {
+
+  document.getElementById("registrationMessage").innerHTML = `
+
+    <div class="alert alert-success">
+
+      Student Registered Successfully!
+
+    </div>
+
+  `;
+
+}
+
+</script>
+
+</body>
+
+</html>

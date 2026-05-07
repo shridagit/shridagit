@@ -1,0 +1,387 @@
+<!doctype html>
+
+<html
+  lang="en"
+  class="layout-wide customizer-hide"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
+
+  <title>Teacher Registration | Volunteer LMS</title>
+
+  <meta name="description" content="Volunteer LMS Teacher Registration" />
+
+  <!-- Favicon -->
+
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico" />
+
+  <!-- Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+
+  <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+
+  <!-- Core CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+
+  <link rel="stylesheet" href="../assets/css/demo.css" />
+
+  <!-- Vendors CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+
+  <!-- Page CSS -->
+
+  <link rel="stylesheet" href="../assets/vendor/css/pages/page-auth.css" />
+
+  <!-- Helpers -->
+
+  <script src="../assets/vendor/js/helpers.js"></script>
+
+  <!-- Config -->
+
+  <script src="../assets/js/config.js"></script>
+
+</head>
+
+<body>
+
+<!-- Content -->
+
+<div class="container-xxl">
+
+  <div class="authentication-wrapper authentication-basic container-p-y">
+
+    <div class="authentication-inner" style="max-width:900px;">
+
+      <!-- Registration Card -->
+
+      <div class="card px-sm-6 px-0">
+
+        <div class="card-body">
+
+          <!-- Heading -->
+
+          <div class="text-center mb-5">
+
+            <h2 class="text-primary fw-bold">
+
+              Teacher Registration
+
+            </h2>
+
+            <p class="mb-0">
+
+              Add new teacher to Volunteer LMS
+
+            </p>
+
+          </div>
+
+          <!-- Registration Form -->
+
+          <form id="teacherRegisterForm">
+
+            <div class="row">
+
+              <!-- Teacher Name -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Full Name
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter teacher name"
+                  required />
+
+              </div>
+
+              <!-- Email -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Email Address
+
+                </label>
+
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Enter email address"
+                  required />
+
+              </div>
+
+              <!-- Mobile -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Mobile Number
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter mobile number"
+                  required />
+
+              </div>
+
+              <!-- Teacher ID -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Teacher ID
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="TEC501"
+                  required />
+
+              </div>
+
+              <!-- Department -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Department
+
+                </label>
+
+                <select class="form-control">
+
+                  <option>Python Programming</option>
+
+                  <option>Data Science</option>
+
+                  <option>Web Development</option>
+
+                  <option>Java Programming</option>
+
+                </select>
+
+              </div>
+
+              <!-- Qualification -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Qualification
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter qualification" />
+
+              </div>
+
+              <!-- Experience -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Experience
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Example: 8 Years" />
+
+              </div>
+
+              <!-- Joining Date -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Joining Date
+
+                </label>
+
+                <input
+                  type="date"
+                  class="form-control" />
+
+              </div>
+
+              <!-- Address -->
+
+              <div class="col-12 mb-3">
+
+                <label class="form-label">
+
+                  Address
+
+                </label>
+
+                <textarea
+                  class="form-control"
+                  rows="3"
+                  placeholder="Enter teacher address"></textarea>
+
+              </div>
+
+              <!-- Username -->
+
+              <div class="col-md-6 mb-3">
+
+                <label class="form-label">
+
+                  Username
+
+                </label>
+
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="teacher@lms.com" />
+
+              </div>
+
+              <!-- Password -->
+
+              <div class="col-md-6 mb-4">
+
+                <label class="form-label">
+
+                  Password
+
+                </label>
+
+                <input
+                  type="password"
+                  class="form-control"
+                  placeholder="Create password" />
+
+              </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="d-flex gap-3">
+
+              <button
+                type="button"
+                class="btn btn-primary"
+                onclick="registerTeacher()">
+
+                Register Teacher
+
+              </button>
+
+              <button
+                type="reset"
+                class="btn btn-outline-secondary">
+
+                Reset Form
+
+              </button>
+
+            </div>
+
+          </form>
+
+          <!-- Success Message -->
+
+          <div
+            id="registrationMessage"
+            class="mt-4">
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- /Registration Card -->
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- / Content -->
+
+<!-- Core JS -->
+
+<script src="../assets/vendor/libs/jquery/jquery.js"></script>
+
+<script src="../assets/vendor/libs/popper/popper.js"></script>
+
+<script src="../assets/vendor/js/bootstrap.js"></script>
+
+<script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+
+<script src="../assets/vendor/js/menu.js"></script>
+
+<!-- Main JS -->
+
+<script src="../assets/js/main.js"></script>
+
+<!-- Registration Script -->
+
+<script>
+
+function registerTeacher() {
+
+  document.getElementById("registrationMessage").innerHTML = `
+
+    <div class="alert alert-success">
+
+      Teacher Registered Successfully!
+
+    </div>
+
+  `;
+
+}
+
+</script>
+
+</body>
+
+</html>
